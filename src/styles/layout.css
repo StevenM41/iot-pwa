@@ -1,0 +1,23 @@
+.app-shell {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.app-body {
+    display: grid;
+    grid-template-columns: 260px 1fr;
+    gap: 18px;
+    padding: 18px;
+}
+
+.app-content {
+    min-height: calc(100vh - 160px);
+}
+
+/* Responsive: sidebar au-dessus sur mobile */
+@media (max-width: 900px) {
+    .app-body {
+        grid-template-columns: 1fr;
+    }
+}
